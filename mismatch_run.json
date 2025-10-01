@@ -1,0 +1,26 @@
+{
+  "estimate_vs_actual": {
+    "estimated_patient_responsibility": 230.0,
+    "actual_patient_responsibility": 280.0,
+    "delta": 50.0,
+    "threshold": 11.5,
+    "status": "DOES_NOT_CHECK_OUT"
+  },
+  "insurance_paid": 120.0,
+  "notes_summary": [
+    {
+      "code": "NT",
+      "lines": [
+        "D1110"
+      ],
+      "reason": "Plan does not provide benefits for this service."
+    },
+    {
+      "code": "AA",
+      "lines": [
+        "D1351"
+      ],
+      "reason": "Alternate benefit allowance applied; plan paid based on a lower-cost covered service."
+    }
+  ]
+}

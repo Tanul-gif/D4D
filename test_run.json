@@ -1,0 +1,26 @@
+{
+  "estimate_vs_actual": {
+    "estimated_patient_responsibility": 230.0,
+    "actual_patient_responsibility": 233.0,
+    "delta": 3.0,
+    "threshold": 11.5,
+    "status": "CHECKS_OUT"
+  },
+  "insurance_paid": 155.0,
+  "notes_summary": [
+    {
+      "code": "NT",
+      "lines": [
+        "D0602"
+      ],
+      "reason": "Plan does not provide benefits for this service."
+    },
+    {
+      "code": "OA",
+      "lines": [
+        "D1208"
+      ],
+      "reason": "Benefits for fluoride treatments are not provided due to age limitation."
+    }
+  ]
+}
